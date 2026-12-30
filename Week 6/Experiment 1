@@ -11,4 +11,3 @@ fact=fact*i;
 }
 printf("\n Factorial=%d",fact);
 }
- 
