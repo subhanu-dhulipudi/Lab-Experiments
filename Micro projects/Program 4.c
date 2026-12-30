@@ -1,7 +1,6 @@
 /*Develop a C program for a Contact Book using dynamic memory: use structures,
 pointers, malloc()/realloc() and string handling functions to add, search, delete and
-display contacts.
- */
+display contacts. */
 
 #include <stdio.h>
 #include <stdlib.h>
